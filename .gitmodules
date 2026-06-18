@@ -1,0 +1,3 @@
+[submodule "zxrecomp"]
+	path = zxrecomp
+	url = https://github.com/sp00nznet/zxrecomp.git
